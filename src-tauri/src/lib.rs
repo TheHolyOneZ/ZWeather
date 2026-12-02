@@ -70,6 +70,7 @@ pub fn run() {
             commands::set_tray_tooltip,
             commands::set_tray_icon,
             commands::open_dashboard,
+            commands::fit_tray_popover,
         ])
         .build(tauri::generate_context!())
         .expect("error while building ZWeather")

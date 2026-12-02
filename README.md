@@ -8,7 +8,7 @@
 <sub>No account. No telemetry. No cloud sync.</sub></p>
 
 <p>
-  <img src="https://img.shields.io/badge/version-0.1.4-8b5cf6?style=flat-square" alt="Version 0.1.4" />
+  <img src="https://img.shields.io/badge/version-0.1.5-8b5cf6?style=flat-square" alt="Version 0.1.5" />
   <img src="https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white&style=flat-square" alt="Tauri 2" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white&style=flat-square" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white&style=flat-square" alt="TypeScript" />
@@ -252,7 +252,7 @@ A small pill in the title bar shows when the data was last updated. It turns �
 |---|---|
 | **Tray icon** | Live condition icon and/or temperature for your primary location — configurable in Settings |
 | **Tray tooltip** | Location · condition · temperature *(Windows / macOS)* |
-| **Left-click** | Compact popover next to the tray icon — current conditions and a 6-hour strip; closes when you click away *(Windows / macOS)* |
+| **Left-click** | Compact popover next to the tray icon — current conditions and a 6-hour strip; closes when you click away *(Windows / macOS)*. It grows with your system text size and always stays on screen |
 | **Right-click** | *Open Dashboard* · *Quit* |
 | **Closing the dashboard** | ZWeather keeps running in the tray and the dashboard is fully released, so it uses next to no CPU or memory until you reopen it. Severe-weather notifications keep working. |
 

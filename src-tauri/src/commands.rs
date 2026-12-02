@@ -250,7 +250,7 @@ pub async fn search_locations(query: String, language: Option<String>) -> Result
         urlencoding::encode(&lang),
     );
     let client = reqwest::Client::builder()
-        .user_agent("ZWeather/0.1.4")
+        .user_agent("ZWeather/0.1.5")
         .build()?;
     let resp: serde_json::Value = client.get(&url).send().await?.json().await?;
     let results = match resp["results"].as_array() {
@@ -312,6 +312,11 @@ pub fn set_tray_icon(
 #[tauri::command]
 pub async fn open_dashboard(app: AppHandle) {
     crate::tray::show_main(&app);
+}
+
+#[tauri::command]
+pub async fn fit_tray_popover(app: AppHandle, width: f64, height: f64) {
+    crate::tray::fit_popover(&app, width, height);
 }
 
 async fn geocode_match(
@@ -400,7 +405,7 @@ pub async fn refresh_location_names(
     };
 
     let client = reqwest::Client::builder()
-        .user_agent("ZWeather/0.1.4")
+        .user_agent("ZWeather/0.1.5")
         .build()?;
 
     for (id, stored_name, lat, lon, geo_id) in locations {
